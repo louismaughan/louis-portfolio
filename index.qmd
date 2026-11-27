@@ -19,10 +19,10 @@ My main interests are opposition analysis, scouting analysis and predictive mode
 ## Featured project
 
 ::: {.callout-box}
-**Coming soon:**
+**Power BI dashboard**
 
 West Ham 2026/27 season performance dashboard:
-[West Ham season dashboard (Power BI)](projects/recruitment-dashboard.qmd)
+[West Ham season healthcheck (Power BI)](projects/weekly-healthcheck.qmd)
 :::
 
 ## Latest writing

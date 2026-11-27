@@ -1,0 +1,46 @@
+---
+title: "West Ham weekly healthcheck dashboard"
+description: "A healthcheck of West Ham's season using a Power BI player comparison dashboard."
+date: "2026-11-27"
+categories: [power-bi]
+---
+
+::: {.callout-note}
+The dashboard will be updated weekly and the findings will be in the [blog section](blog/index.qmd) of this site.
+:::
+
+## The question
+
+How are the players in the West Ham squad currently performing?
+
+## The data
+
+All the data comes from Wyscout for the 2026 to 2027 season.
+
+## The method
+
+I downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.
+
+There is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using 'successful defensive actions per 90 mins', 'crosses per 90 mins', 'progressive runs per 90 mins' and 'expected assists (xA)'.
+
+The first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard.
+
+## The dashboard
+
+*Embed your Power BI report here. If "Publish to web" isn't available on your account, use a screenshot and link to the .pbix file in your GitHub repo.*
+
+```html
+<!-- Paste the Power BI embed iframe here, using the dashboard-embed class: -->
+<!-- <iframe class="dashboard-embed" src="YOUR-POWER-BI-PUBLISH-TO-WEB-URL" allowfullscreen></iframe> -->
+```
+
+## What I found
+
+From the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.
+
+It is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn't take enough shots. As a result his xG numbers are low.
+
+## What a club could do with this
+
+A club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data.
+
