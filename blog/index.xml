@@ -28,17 +28,17 @@
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://louismaughan.github.io/louis-portfolio/blog1.png" class="img-fluid figure-img"></p>
-<figcaption>Morato v league average radar plot</figcaption>
+<figcaption>Morato vs league average radar plot</figcaption>
 </figure>
 </div>
-<p>The above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done OK in certain areas. It also gives us an idea of the job Nuno wanted him to do. Be solid defensively and link play on the left and into midfield. For that role we can say he’s probably done an OK job.</p>
-<p>Morato has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.</p>
+<p>The above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.</p>
+<p>He has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.</p>
 <p>With Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side.</p>
-<ul>
-<li><strong>Projects and dashboards</strong> built with Python and Power BI, each starting from a real football question.</li>
-<li><strong>Short write-ups</strong> explaining what I found in plain language, not just the code.</li>
-<li><strong>Honest notes</strong> on what worked, what didn’t, and what I’d do differently.</li>
-</ul>
+</section>
+<section id="what-kind-of-role-was-morato-expected-to-play" class="level2">
+<h2 class="anchored" data-anchor-id="what-kind-of-role-was-morato-expected-to-play">What kind of role was Morato expected to play?</h2>
+<p>The data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.</p>
+<p>Nuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him.</p>
 </section>
 <section id="do-west-ham-already-have-a-better-left-back" class="level2">
 <h2 class="anchored" data-anchor-id="do-west-ham-already-have-a-better-left-back">Do West Ham already have a better left back?</h2>
@@ -51,7 +51,7 @@
 </section>
 
  ]]></description>
-  <category>Performance analyis</category>
+  <category>Performance analysis</category>
   <guid>https://louismaughan.github.io/louis-portfolio/blog/posts/welcome/</guid>
   <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
 </item>

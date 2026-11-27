@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Where is it going wrong? Left back: part 1\n\n\n\nPerformance analysis\n\n\n\n\nHow are West Ham really doing at left back and do we need a replacement in January?.\n\n\n\n\n\n\nNov 11, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "",
+    "section": "What I do",
+    "text": "What I do\nMy main interests are opposition analysis, scouting analysis and predictive modeling using expected goals. I use Python and Power BI to ask practical questions about the game: who should a club look at, how does a team really play, and what should a coach take from the next match."
+  },
+  {
+    "objectID": "index.html#featured-project",
+    "href": "index.html#featured-project",
+    "title": "",
+    "section": "Featured project",
+    "text": "Featured project\n\nComing soon:\nWest Ham 2026/27 season performance dashboard: West Ham season dashboard (Power BI)"
+  },
+  {
+    "objectID": "index.html#latest-writing",
+    "href": "index.html#latest-writing",
+    "title": "",
+    "section": "Latest writing",
+    "text": "Latest writing\nSee the blog for my latest posts."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "The best way to reach me is through any of these:\n\nLinkedIn: linkedin.com/in/louismaughan\nGitHub: github.com/louismaughan\nX / Bluesky: [add your handle]"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About me",
@@ -42,18 +84,32 @@
     "text": "Get in touch\nI’d love to hear from anyone working in or around football analytics. You can find me on the contact page."
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
+    "objectID": "blog/posts/welcome/index.html",
+    "href": "blog/posts/welcome/index.html",
+    "title": "Where is it going wrong? Left back: part 1",
     "section": "",
-    "text": "Where is it going wrong? Left back: part 1\n\n\n\nPerformance analyis\n\n\n\n\nHow are West Ham really doing at left back and do we need a replacement in January?.\n\n\n\n\n\n\nNov 11, 2026\n\n\n\n\n\nNo matching items"
+    "text": "West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.\nLet’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.\nLet’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "The best way to reach me is through any of these:\n\nLinkedIn: linkedin.com/in/louismaughan\nGitHub: github.com/louismaughan\nX / Bluesky: [add your handle]"
+    "objectID": "blog/posts/welcome/index.html#how-is-morato-performing",
+    "href": "blog/posts/welcome/index.html#how-is-morato-performing",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "How is Morato performing?",
+    "text": "How is Morato performing?\nMorato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.\n\n\n\nMorato vs league average radar plot\n\n\nThe above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.\nHe has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.\nWith Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
+    "href": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "What kind of role was Morato expected to play?",
+    "text": "What kind of role was Morato expected to play?\nThe data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.\nNuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
+    "href": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "Do West Ham already have a better left back?",
+    "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
   },
   {
     "objectID": "projects/recruitment-dashboard.html",
@@ -110,54 +166,5 @@
     "title": "Finding undervalued midfielders",
     "section": "Code and data",
     "text": "Code and data\n\nGitHub repository"
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html",
-    "href": "blog/posts/welcome/index.html",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "",
-    "text": "West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.\nLet’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.\nLet’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "href": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "How is Morato performing?",
-    "text": "How is Morato performing?\nMorato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.\n\n\n\nMorato v league average radar plot\n\n\nThe above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done OK in certain areas. It also gives us an idea of the job Nuno wanted him to do. Be solid defensively and link play on the left and into midfield. For that role we can say he’s probably done an OK job.\nMorato has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.\nWith Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side.\n\nProjects and dashboards built with Python and Power BI, each starting from a real football question.\nShort write-ups explaining what I found in plain language, not just the code.\nHonest notes on what worked, what didn’t, and what I’d do differently."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "href": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "Do West Ham already have a better left back?",
-    "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "",
-    "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "",
-    "section": "What I do",
-    "text": "What I do\nMy main interests are opposition analysis, scouting analysis and predictive modeling using expected goals. I use Python and Power BI to ask practical questions about the game: who should a club look at, how does a team really play, and what should a coach take from the next match."
-  },
-  {
-    "objectID": "index.html#featured-project",
-    "href": "index.html#featured-project",
-    "title": "",
-    "section": "Featured project",
-    "text": "Featured project\n\nComing soon:\nWest Ham 2026/27 season performance dashboard: West Ham season dashboard (Power BI)"
-  },
-  {
-    "objectID": "index.html#latest-writing",
-    "href": "index.html#latest-writing",
-    "title": "",
-    "section": "Latest writing",
-    "text": "Latest writing\nSee the blog for my latest posts."
   }
 ]
