@@ -1,5 +1,54 @@
 [
   {
+    "objectID": "projects/weekly-healthcheck.html",
+    "href": "projects/weekly-healthcheck.html",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "",
+    "text": "Note\n\n\n\nThe dashboard will be updated weekly and the findings will be in the blog section of this site."
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#the-question",
+    "href": "projects/weekly-healthcheck.html#the-question",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "The question",
+    "text": "The question\nHow are the players in the West Ham squad currently performing?"
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#the-data",
+    "href": "projects/weekly-healthcheck.html#the-data",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "The data",
+    "text": "The data\nAll the data comes from Wyscout for the 2026 to 2027 season."
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#the-method",
+    "href": "projects/weekly-healthcheck.html#the-method",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "The method",
+    "text": "The method\nI downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.\nThere is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using ‘successful defensive actions per 90 mins’, ‘crosses per 90 mins’, ‘progressive runs per 90 mins’ and ‘expected assists (xA)’.\nThe first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard."
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#the-dashboard",
+    "href": "projects/weekly-healthcheck.html#the-dashboard",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "The dashboard",
+    "text": "The dashboard\nEmbed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.\n&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;\n&lt;!-- &lt;iframe class=\"dashboard-embed\" src=\"YOUR-POWER-BI-PUBLISH-TO-WEB-URL\" allowfullscreen&gt;&lt;/iframe&gt; --&gt;"
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#what-i-found",
+    "href": "projects/weekly-healthcheck.html#what-i-found",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "What I found",
+    "text": "What I found\nFrom the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.\nIt is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn’t take enough shots. As a result his xG numbers are low."
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
+    "href": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
+    "title": "West Ham weekly healthcheck dashboard",
+    "section": "What a club could do with this",
+    "text": "What a club could do with this\nA club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data."
+  },
+  {
     "objectID": "blog/index.html",
     "href": "blog/index.html",
     "title": "Blog",
@@ -25,7 +74,7 @@
     "href": "index.html#featured-project",
     "title": "",
     "section": "Featured project",
-    "text": "Featured project\n\nComing soon:\nWest Ham 2026/27 season performance dashboard: West Ham season dashboard (Power BI)"
+    "text": "Featured project\n\nPower BI dashboard\nWest Ham 2026/27 season performance dashboard: West Ham season healthcheck (Power BI)"
   },
   {
     "objectID": "index.html#latest-writing",
@@ -110,61 +159,5 @@
     "title": "Where is it going wrong? Left back: part 1",
     "section": "Do West Ham already have a better left back?",
     "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html",
-    "href": "projects/recruitment-dashboard.html",
-    "title": "Finding undervalued midfielders",
-    "section": "",
-    "text": "Note\n\n\n\nThis is a template for a project page. Replace the text in each section with your own work. Delete this note when you’re done."
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#the-question",
-    "href": "projects/recruitment-dashboard.html#the-question",
-    "title": "Finding undervalued midfielders",
-    "section": "The question",
-    "text": "The question\nOne sentence on what you wanted to find out, in football terms. For example: which midfielders in a given league are doing the work of a more expensive player, and who should a club take a closer look at?"
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#the-data",
-    "href": "projects/recruitment-dashboard.html#the-data",
-    "title": "Finding undervalued midfielders",
-    "section": "The data",
-    "text": "The data\nWhere the data came from (e.g. StatsBomb open data, FBref), the competitions and seasons you used, and any limits you should be honest about, such as sample size or minutes played."
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#the-method",
-    "href": "projects/recruitment-dashboard.html#the-method",
-    "title": "Finding undervalued midfielders",
-    "section": "The method",
-    "text": "The method\nA short plain-English walkthrough: how you cleaned the data, which metrics you built (per-90 numbers, percentile ranks, role filters) and why you chose them.\n# Include the key snippet of analysis here, or link to the full notebook on GitHub.\nimport pandas as pd"
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#the-dashboard",
-    "href": "projects/recruitment-dashboard.html#the-dashboard",
-    "title": "Finding undervalued midfielders",
-    "section": "The dashboard",
-    "text": "The dashboard\nEmbed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.\n&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;\n&lt;!-- &lt;iframe class=\"dashboard-embed\" src=\"YOUR-POWER-BI-PUBLISH-TO-WEB-URL\" allowfullscreen&gt;&lt;/iframe&gt; --&gt;"
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#what-i-found",
-    "href": "projects/recruitment-dashboard.html#what-i-found",
-    "title": "Finding undervalued midfielders",
-    "section": "What I found",
-    "text": "What I found\nYour two or three key findings, written for a head of recruitment rather than a data scientist."
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#what-a-club-could-do-with-this",
-    "href": "projects/recruitment-dashboard.html#what-a-club-could-do-with-this",
-    "title": "Finding undervalued midfielders",
-    "section": "What a club could do with this",
-    "text": "What a club could do with this\nThe “so what”. How would a recruitment team, coach or analyst actually use this? What would you do next with more data?"
-  },
-  {
-    "objectID": "projects/recruitment-dashboard.html#code-and-data",
-    "href": "projects/recruitment-dashboard.html#code-and-data",
-    "title": "Finding undervalued midfielders",
-    "section": "Code and data",
-    "text": "Code and data\n\nGitHub repository"
   }
 ]
