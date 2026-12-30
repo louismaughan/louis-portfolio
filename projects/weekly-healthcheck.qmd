@@ -1,7 +1,7 @@
 ---
-title: "West Ham weekly healthcheck dashboard"
+title: "West Ham weekly healthcheck Power BI dashboard"
 description: "A healthcheck of West Ham's season using a Power BI player comparison dashboard."
-date: "2026-11-27"
+date: "2026-12-22"
 categories: [power-bi]
 ---
 
@@ -9,23 +9,54 @@ categories: [power-bi]
 The dashboard will be updated weekly and the findings will be in the [blog section](blog/index.qmd) of this site.
 :::
 
-## The question
+## The aim
 
-How are the players in the West Ham squad currently performing?
+To create a Power BI dashbaord showing how West Ham's squad is performing this season. The dashboard could be used to: <ul>
+<li>compare player performance by position</li>
+<li>evaluate player performance against the team's tactical style</li> 
+<li>identify any gaps in the squad prior to transfer windows</li>
+</ul>
+
+My plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham's season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.
+
+The position grouping screens then provide a scatter plot showing each player's performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position.
 
 ## The data
 
 All the data comes from Wyscout for the 2026 to 2027 season.
 
-## The method
+## The method 
 
-I downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.
+<h3>Part 1 - preparing the data in python</h3>
+Firstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.
 
-There is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using 'successful defensive actions per 90 mins', 'crosses per 90 mins', 'progressive runs per 90 mins' and 'expected assists (xA)'.
+I started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn't all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An 'in possession' rating (attack) and an 'out of possession' rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.  
 
-The first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard.
+The position groups I created ratings for were:
+<ul>
+<li>Full backs</li>
+<li>Centre backs</li>
+<li>Central midfielders</li>
+<li>Forwards/wingers</li>
+<li>Strikers</li>
+</ul>
+
+I only had a couple of available metrics for goalkeepers so didn't need to create ratings for that positional screen. 
+
+After creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.
+
+<h3>Part 2 - building the dashboard</h3>
+The build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.
+
+I started with full backs and created a scatter plot to show how each of West Ham's full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham's full backs are required to overlap and create width. 
+
+I then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used 'prevented goals' and 'save rate' on the scatter and expected goals against for the additional bar plot. 
 
 ## The dashboard
+
+The below screenshots show the different pages of the dashboard.
+
+![Intro page](projects\dashboard.png)
 
 *Embed your Power BI report here. If "Publish to web" isn't available on your account, use a screenshot and link to the .pbix file in your GitHub repo.*
 
