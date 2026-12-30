@@ -9,7 +9,7 @@
 <link>https://louismaughan.github.io/louis-portfolio/blog/</link>
 <atom:link href="https://louismaughan.github.io/louis-portfolio/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Football data analytics portfolio: projects, dashboards and writing.</description>
-<generator>quarto-1.11.9</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Where is it going wrong? Left back: part 1</title>

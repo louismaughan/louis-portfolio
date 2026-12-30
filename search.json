@@ -2,58 +2,51 @@
   {
     "objectID": "projects/weekly-healthcheck.html",
     "href": "projects/weekly-healthcheck.html",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "",
     "text": "Note\n\n\n\nThe dashboard will be updated weekly and the findings will be in the blog section of this site."
   },
   {
-    "objectID": "projects/weekly-healthcheck.html#the-question",
-    "href": "projects/weekly-healthcheck.html#the-question",
-    "title": "West Ham weekly healthcheck dashboard",
-    "section": "The question",
-    "text": "The question\nHow are the players in the West Ham squad currently performing?"
+    "objectID": "projects/weekly-healthcheck.html#the-aim",
+    "href": "projects/weekly-healthcheck.html#the-aim",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
+    "section": "The aim",
+    "text": "The aim\nTo create a Power BI dashbaord showing how West Ham’s squad is performing this season. The dashboard could be used to:\n\n\ncompare player performance by position\n\n\nevaluate player performance against the team’s tactical style\n\n\nidentify any gaps in the squad prior to transfer windows\n\n\nMy plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham’s season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.\nThe position grouping screens then provide a scatter plot showing each player’s performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#the-data",
     "href": "projects/weekly-healthcheck.html#the-data",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "The data",
     "text": "The data\nAll the data comes from Wyscout for the 2026 to 2027 season."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#the-method",
     "href": "projects/weekly-healthcheck.html#the-method",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "The method",
-    "text": "The method\nI downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.\nThere is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using ‘successful defensive actions per 90 mins’, ‘crosses per 90 mins’, ‘progressive runs per 90 mins’ and ‘expected assists (xA)’.\nThe first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard."
+    "text": "The method\n\nPart 1 - preparing the data in python\n\nFirstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.\nI started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn’t all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An ‘in possession’ rating (attack) and an ‘out of possession’ rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.\nThe position groups I created ratings for were:\n\n\nFull backs\n\n\nCentre backs\n\n\nCentral midfielders\n\n\nForwards/wingers\n\n\nStrikers\n\n\nI only had a couple of available metrics for goalkeepers so didn’t need to create ratings for that positional screen.\nAfter creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.\n\nPart 2 - building the dashboard\n\nThe build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.\nI started with full backs and created a scatter plot to show how each of West Ham’s full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham’s full backs are required to overlap and create width.\nI then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used ‘prevented goals’ and ‘save rate’ on the scatter and expected goals against for the additional bar plot."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#the-dashboard",
     "href": "projects/weekly-healthcheck.html#the-dashboard",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "The dashboard",
-    "text": "The dashboard\nEmbed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.\n&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;\n&lt;!-- &lt;iframe class=\"dashboard-embed\" src=\"YOUR-POWER-BI-PUBLISH-TO-WEB-URL\" allowfullscreen&gt;&lt;/iframe&gt; --&gt;"
+    "text": "The dashboard\nThe below screenshots show the different pages of the dashboard.\n\n\n\nIntro page\n\n\nEmbed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.\n&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;\n&lt;!-- &lt;iframe class=\"dashboard-embed\" src=\"YOUR-POWER-BI-PUBLISH-TO-WEB-URL\" allowfullscreen&gt;&lt;/iframe&gt; --&gt;"
   },
   {
     "objectID": "projects/weekly-healthcheck.html#what-i-found",
     "href": "projects/weekly-healthcheck.html#what-i-found",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "What I found",
     "text": "What I found\nFrom the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.\nIt is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn’t take enough shots. As a result his xG numbers are low."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
     "href": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
-    "title": "West Ham weekly healthcheck dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "What a club could do with this",
     "text": "What a club could do with this\nA club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data."
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Where is it going wrong? Left back: part 1\n\n\n\nPerformance analysis\n\n\n\n\nHow are West Ham really doing at left back and do we need a replacement in January?.\n\n\n\n\n\n\nNov 11, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -84,11 +77,46 @@
     "text": "Latest writing\nSee the blog for my latest posts."
   },
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Where is it going wrong? Left back: part 1\n\n\n\nPerformance analysis\n\n\n\n\nHow are West Ham really doing at left back and do we need a replacement in January?.\n\n\n\n\n\n\nNov 11, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "contact.html",
     "href": "contact.html",
     "title": "Contact",
     "section": "",
     "text": "The best way to reach me is through any of these:\n\nLinkedIn: linkedin.com/in/louismaughan\nGitHub: github.com/louismaughan\nX / Bluesky: [add your handle]"
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html",
+    "href": "blog/posts/welcome/index.html",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "",
+    "text": "West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.\nLet’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.\nLet’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#how-is-morato-performing",
+    "href": "blog/posts/welcome/index.html#how-is-morato-performing",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "How is Morato performing?",
+    "text": "How is Morato performing?\nMorato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.\n\n\n\nMorato vs league average radar plot\n\n\nThe above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.\nHe has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.\nWith Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
+    "href": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "What kind of role was Morato expected to play?",
+    "text": "What kind of role was Morato expected to play?\nThe data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.\nNuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
+    "href": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
+    "title": "Where is it going wrong? Left back: part 1",
+    "section": "Do West Ham already have a better left back?",
+    "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
   },
   {
     "objectID": "about.html",
@@ -131,33 +159,5 @@
     "title": "About me",
     "section": "Get in touch",
     "text": "Get in touch\nI’d love to hear from anyone working in or around football analytics. You can find me on the contact page."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html",
-    "href": "blog/posts/welcome/index.html",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "",
-    "text": "West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.\nLet’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.\nLet’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "href": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "How is Morato performing?",
-    "text": "How is Morato performing?\nMorato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.\n\n\n\nMorato vs league average radar plot\n\n\nThe above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.\nHe has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.\nWith Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
-    "href": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "What kind of role was Morato expected to play?",
-    "text": "What kind of role was Morato expected to play?\nThe data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.\nNuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "href": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "Do West Ham already have a better left back?",
-    "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
   }
 ]

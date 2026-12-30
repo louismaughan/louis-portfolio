@@ -2,14 +2,14 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-27">
+<meta name="dcterms.date" content="2026-12-22">
 <meta name="description" content="A healthcheck of West Ham’s season using a Power BI player comparison dashboard.">
 
-<title>West Ham weekly healthcheck dashboard – Louis Maughan - football analysis</title>
+<title>West Ham weekly healthcheck Power BI dashboard – Louis Maughan - football analysis</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,10 +81,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ce407429e44066e302e268a40a6c94bc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bfc23f53a76c53b6b29b4331b2835593.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -171,7 +171,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question">The question</a></li>
+  <li><a href="#the-aim" id="toc-the-aim" class="nav-link active" data-scroll-target="#the-aim">The aim</a></li>
   <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The data</a></li>
   <li><a href="#the-method" id="toc-the-method" class="nav-link" data-scroll-target="#the-method">The method</a></li>
   <li><a href="#the-dashboard" id="toc-the-dashboard" class="nav-link" data-scroll-target="#the-dashboard">The dashboard</a></li>
@@ -185,7 +185,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">West Ham weekly healthcheck dashboard</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<div class="quarto-title-block"><div><h1 class="title">West Ham weekly healthcheck Power BI dashboard</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
   <div class="quarto-categories">
     <div class="quarto-category">power-bi</div>
   </div>
@@ -204,7 +204,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 27, 2026</p>
+      <p class="date">December 22, 2026</p>
     </div>
   </div>
   
@@ -229,9 +229,22 @@ Note
 <p>The dashboard will be updated weekly and the findings will be in the <a href="blog/index.qmd">blog section</a> of this site.</p>
 </div>
 </div>
-<section id="the-question" class="level2">
-<h2 class="anchored" data-anchor-id="the-question">The question</h2>
-<p>How are the players in the West Ham squad currently performing?</p>
+<section id="the-aim" class="level2">
+<h2 class="anchored" data-anchor-id="the-aim">The aim</h2>
+To create a Power BI dashbaord showing how West Ham’s squad is performing this season. The dashboard could be used to:
+<ul>
+<li>
+compare player performance by position
+</li>
+<li>
+evaluate player performance against the team’s tactical style
+</li>
+<li>
+identify any gaps in the squad prior to transfer windows
+</li>
+</ul>
+<p>My plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham’s season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.</p>
+<p>The position grouping screens then provide a scatter plot showing each player’s performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position.</p>
 </section>
 <section id="the-data" class="level2">
 <h2 class="anchored" data-anchor-id="the-data">The data</h2>
@@ -239,12 +252,47 @@ Note
 </section>
 <section id="the-method" class="level2">
 <h2 class="anchored" data-anchor-id="the-method">The method</h2>
-<p>I downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.</p>
-<p>There is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using ‘successful defensive actions per 90 mins’, ‘crosses per 90 mins’, ‘progressive runs per 90 mins’ and ‘expected assists (xA)’.</p>
-<p>The first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard.</p>
+<h3 class="anchored">
+Part 1 - preparing the data in python
+</h3>
+<p>Firstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.</p>
+<p>I started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn’t all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An ‘in possession’ rating (attack) and an ‘out of possession’ rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.</p>
+The position groups I created ratings for were:
+<ul>
+<li>
+Full backs
+</li>
+<li>
+Centre backs
+</li>
+<li>
+Central midfielders
+</li>
+<li>
+Forwards/wingers
+</li>
+<li>
+Strikers
+</li>
+</ul>
+<p>I only had a couple of available metrics for goalkeepers so didn’t need to create ratings for that positional screen.</p>
+<p>After creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.</p>
+<h3 class="anchored">
+Part 2 - building the dashboard
+</h3>
+<p>The build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.</p>
+<p>I started with full backs and created a scatter plot to show how each of West Ham’s full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham’s full backs are required to overlap and create width.</p>
+<p>I then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used ‘prevented goals’ and ‘save rate’ on the scatter and expected goals against for the additional bar plot.</p>
 </section>
 <section id="the-dashboard" class="level2">
 <h2 class="anchored" data-anchor-id="the-dashboard">The dashboard</h2>
+<p>The below screenshots show the different pages of the dashboard.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="projects\dashboard.png" class="img-fluid figure-img"></p>
+<figcaption>Intro page</figcaption>
+</figure>
+</div>
 <p><em>Embed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.</em></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode html code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- &lt;iframe class="dashboard-embed" src="YOUR-POWER-BI-PUBLISH-TO-WEB-URL" allowfullscreen&gt;&lt;/iframe&gt; --&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -816,9 +864,9 @@ Note
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "West Ham weekly healthcheck dashboard"</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "West Ham weekly healthcheck Power BI dashboard"</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "A healthcheck of West Ham's season using a Power BI player comparison dashboard."</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "2026-11-27"</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "2026-12-22"</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="an">categories:</span><span class="co"> [power-bi]</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a></span>
@@ -826,40 +874,71 @@ Note
 <span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>The dashboard will be updated weekly and the findings will be in the <span class="co">[</span><span class="ot">blog section</span><span class="co">](blog/index.qmd)</span> of this site.</span>
 <span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>:::</span>
 <span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="fu">## The question</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="fu">## The aim</span></span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>How are the players in the West Ham squad currently performing?</span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="fu">## The data</span></span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>All the data comes from Wyscout for the 2026 to 2027 season.</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>To create a Power BI dashbaord showing how West Ham's squad is performing this season. The dashboard could be used to: <span class="dt">&lt;</span><span class="kw">ul</span><span class="dt">&gt;</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>compare player performance by position<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>evaluate player performance against the team's tactical style<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span> </span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>identify any gaps in the squad prior to transfer windows<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">ul</span><span class="dt">&gt;</span></span>
 <span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="fu">## The method</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>My plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham's season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.</span>
 <span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>I downloaded the player stats for the West Ham squad from Wyscout. In Power BI I grouped the players by positional rule. For the purposes of the dashboard, the position groups I used were; goalkeepers, fullbacks, centre backs, central midfielders, forwards and strikers.</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>The position grouping screens then provide a scatter plot showing each player's performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position.</span>
 <span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>There is a page in the dashboard for each positional group and this gives me the ability to compare the players in the groups using key metrics for their position. For example full backs are compared using 'successful defensive actions per 90 mins', 'crosses per 90 mins', 'progressive runs per 90 mins' and 'expected assists (xA)'.</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="fu">## The data</span></span>
 <span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>The first page of the dashboard also contains some summary statistics on the season such as Goals v expected goals for and against as well as headlines to summarise the findings on the dashboard.</span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>All the data comes from Wyscout for the 2026 to 2027 season.</span>
 <span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a><span class="fu">## The dashboard</span></span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a><span class="fu">## The method </span></span>
 <span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>*Embed your Power BI report here. If "Publish to web" isn't available on your account, use a screenshot and link to the .pbix file in your GitHub repo.*</span>
-<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a><span class="in">```html</span></span>
-<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;!--</span> Paste the Power BI embed iframe here<span class="op">,</span> using the dashboard<span class="op">-</span>embed class<span class="op">:</span> <span class="op">--&gt;</span></span>
-<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;!--</span> <span class="op">&lt;</span>iframe class<span class="op">=</span><span class="st">"dashboard-embed"</span> src<span class="op">=</span><span class="st">"YOUR-POWER-BI-PUBLISH-TO-WEB-URL"</span> allowfullscreen<span class="op">&gt;&lt;/</span>iframe<span class="op">&gt;</span> <span class="op">--&gt;</span></span>
-<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="fu">## What I found</span></span>
-<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>From the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.</span>
-<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a>It is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn't take enough shots. As a result his xG numbers are low.</span>
-<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a><span class="fu">## What a club could do with this</span></span>
-<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a>A club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">h3</span><span class="dt">&gt;</span>Part 1 - preparing the data in python<span class="dt">&lt;/</span><span class="kw">h3</span><span class="dt">&gt;</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>Firstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.</span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>I started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn't all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An 'in possession' rating (attack) and an 'out of possession' rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.  </span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>The position groups I created ratings for were:</span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">ul</span><span class="dt">&gt;</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>Full backs<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>Centre backs<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>Central midfielders<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>Forwards/wingers<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">li</span><span class="dt">&gt;</span>Strikers<span class="dt">&lt;/</span><span class="kw">li</span><span class="dt">&gt;</span></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">ul</span><span class="dt">&gt;</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>I only had a couple of available metrics for goalkeepers so didn't need to create ratings for that positional screen. </span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>After creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.</span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">h3</span><span class="dt">&gt;</span>Part 2 - building the dashboard<span class="dt">&lt;/</span><span class="kw">h3</span><span class="dt">&gt;</span></span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>The build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.</span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a>I started with full backs and created a scatter plot to show how each of West Ham's full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham's full backs are required to overlap and create width. </span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a>I then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used 'prevented goals' and 'save rate' on the scatter and expected goals against for the additional bar plot. </span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a><span class="fu">## The dashboard</span></span>
+<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a>The below screenshots show the different pages of the dashboard.</span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a><span class="al">![Intro page](projects\dashboard.png)</span></span>
+<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a>*Embed your Power BI report here. If "Publish to web" isn't available on your account, use a screenshot and link to the .pbix file in your GitHub repo.*</span>
+<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="in">```html</span></span>
+<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;!--</span> Paste the Power BI embed iframe here<span class="op">,</span> using the dashboard<span class="op">-</span>embed class<span class="op">:</span> <span class="op">--&gt;</span></span>
+<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;!--</span> <span class="op">&lt;</span>iframe class<span class="op">=</span><span class="st">"dashboard-embed"</span> src<span class="op">=</span><span class="st">"YOUR-POWER-BI-PUBLISH-TO-WEB-URL"</span> allowfullscreen<span class="op">&gt;&lt;/</span>iframe<span class="op">&gt;</span> <span class="op">--&gt;</span></span>
+<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a><span class="fu">## What I found</span></span>
+<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a>From the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.</span>
+<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a>It is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn't take enough shots. As a result his xG numbers are low.</span>
+<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a><span class="fu">## What a club could do with this</span></span>
+<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a>A club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
