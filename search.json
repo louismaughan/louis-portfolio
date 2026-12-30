@@ -11,7 +11,7 @@
     "href": "projects/weekly-healthcheck.html#the-aim",
     "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "The aim",
-    "text": "The aim\nTo create a Power BI dashbaord showing how West Ham’s squad is performing this season. The dashboard could be used to:\n\n\ncompare player performance by position\n\n\nevaluate player performance against the team’s tactical style\n\n\nidentify any gaps in the squad prior to transfer windows\n\n\nMy plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham’s season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.\nThe position grouping screens then provide a scatter plot showing each player’s performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position."
+    "text": "The aim\nTo create a Power BI dashboard showing how West Ham’s squad is performing this season. The dashboard could be used to:\n\n\ncompare player performance by position\n\n\nevaluate player performance against the team’s tactical style\n\n\nidentify any gaps in the squad prior to transfer windows\n\n\nHaving completed a Power BI module as part of my Data Analytics in Football masters, I wanted to try and take these skills and build a dashboard that helps explain West Ham’s season so far.\nI was able to get lots of metrics from Wyscout for the squad. Rather than just pick a few of them to display on a dashboard, however, I decided to divide the squad into positional groups and build ratings specific to each position. The ratings would be weighted and relate a closely as possible to the tactical style of the team. For version 1 of the dashboard, I developed ratings for the ‘in possession’ and ‘out of possession’ phases of play.\nThe dashboard would then display an intro page with general info about the season so far and individual pages for each positional group. Each positional page would contain a scatter plot of the two ratings with minutes played displayed by the size of the marker. I would also include a stacked bar chart for one additional key metric for that position."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#the-data",
@@ -21,32 +21,39 @@
     "text": "The data\nAll the data comes from Wyscout for the 2026 to 2027 season."
   },
   {
-    "objectID": "projects/weekly-healthcheck.html#the-method",
-    "href": "projects/weekly-healthcheck.html#the-method",
+    "objectID": "projects/weekly-healthcheck.html#the-ratings",
+    "href": "projects/weekly-healthcheck.html#the-ratings",
     "title": "West Ham weekly healthcheck Power BI dashboard",
-    "section": "The method",
-    "text": "The method\n\nPart 1 - preparing the data in python\n\nFirstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.\nI started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn’t all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An ‘in possession’ rating (attack) and an ‘out of possession’ rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.\nThe position groups I created ratings for were:\n\n\nFull backs\n\n\nCentre backs\n\n\nCentral midfielders\n\n\nForwards/wingers\n\n\nStrikers\n\n\nI only had a couple of available metrics for goalkeepers so didn’t need to create ratings for that positional screen.\nAfter creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.\n\nPart 2 - building the dashboard\n\nThe build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.\nI started with full backs and created a scatter plot to show how each of West Ham’s full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham’s full backs are required to overlap and create width.\nI then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used ‘prevented goals’ and ‘save rate’ on the scatter and expected goals against for the additional bar plot."
+    "section": "The ratings",
+    "text": "The ratings\nMy key aim for the ratings calculations was to ensure they were related to West Ham’s tactical style while also keeping them fairly simple for version 1. I only had a few useful metrics for goalkeepers so didn’t create ratings for them and just used ‘prevented goals per 90’ and ‘save rate %’.\nFor the rest of the positons the ratings calculations were as follows.\nFull backs\nIn possession = Crosses per 90 (50%), Progressive runs per 90 (30%), Pass success into final third (20%)\nOut of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)\nCentre backs\nIn possession = Pass success (50%), Progressive passes per 90 (30%), Passes per 90 (20%)\nOut of possession = Successful defensive actions per 90 (75%), Aerial duel success (25%)\nMidfielders\nIn possession = Crosses per 90 (50%), Progressive runs per 90 (30%), Through passes per 90 (20%)\nOut of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)\nForwards/Wingers\nIn possession = Dribbles per 90 (50%), Passes into final third per 90 (30%), Expected assists per 90 (20%)\nOut of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)\nStrikers\nIn possession = Expected goals per 90 (50%), Offensive duel success (30%), Touches in box per 90 (20%)\nOut of possession = Successful defensive actions per 90 (75%), Defesive dual success (25%)"
+  },
+  {
+    "objectID": "projects/weekly-healthcheck.html#building-the-dashboard",
+    "href": "projects/weekly-healthcheck.html#building-the-dashboard",
+    "title": "West Ham weekly healthcheck Power BI dashboard",
+    "section": "Building the dashboard",
+    "text": "Building the dashboard\n\nPart 1 - preparing the data in python\n\nFirstly, I needed to split the original data into 2 parts. One part contained all the metrics I needed for my positional ratings and the other contained all the additional metrics I needed for the dashboard. I created a temporary dataframe for the additional metrics to keep them as-is for now.\nFor the positional metrics, I started by standardising all the data using a standardisation scaler. This was done as the data I was using didn’t have a consistent scale. For example, some were percentages like pass success and others were total actions like crosses attempted.\nAfter creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.\n\nPart 2 - building the dashboard\n\nThe build the dashboard I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.\nI started with full backs and created a scatter plot to show how each of West Ham’s full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally, I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham’s full backs are required to overlap and create width and ideally chances from crossing situations.\nI then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeepers I only had a couple of useful metrics so I used ‘prevented goals’ and ‘save rate’ on the scatter and expected goals against for the additional bar plot."
   },
   {
     "objectID": "projects/weekly-healthcheck.html#the-dashboard",
     "href": "projects/weekly-healthcheck.html#the-dashboard",
     "title": "West Ham weekly healthcheck Power BI dashboard",
     "section": "The dashboard",
-    "text": "The dashboard\nThe below screenshots show the different pages of the dashboard.\n\n\n\nIntro page\n\n\nEmbed your Power BI report here. If “Publish to web” isn’t available on your account, use a screenshot and link to the .pbix file in your GitHub repo.\n&lt;!-- Paste the Power BI embed iframe here, using the dashboard-embed class: --&gt;\n&lt;!-- &lt;iframe class=\"dashboard-embed\" src=\"YOUR-POWER-BI-PUBLISH-TO-WEB-URL\" allowfullscreen&gt;&lt;/iframe&gt; --&gt;"
+    "text": "The dashboard\nThe below screenshots show the intro screen and one of the positional screens.\nIntro screen\n\nPositional screen (full backs)"
   },
   {
-    "objectID": "projects/weekly-healthcheck.html#what-i-found",
-    "href": "projects/weekly-healthcheck.html#what-i-found",
+    "objectID": "projects/weekly-healthcheck.html#findings",
+    "href": "projects/weekly-healthcheck.html#findings",
     "title": "West Ham weekly healthcheck Power BI dashboard",
-    "section": "What I found",
-    "text": "What I found\nFrom the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.\nIt is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn’t take enough shots. As a result his xG numbers are low."
+    "section": "Findings",
+    "text": "Findings\nThe dashboard achieved the main aims I had for it. From the plots it was easy to see how the players in the squad were performing on and off the ball. It was possible from the screens, for example, to see that Hermansen was outperforming young goalkeeper Herrick (who had come in for a few games earlier in the season).\nIt was also possible to get an idea from the midfielders screen of some of the strengths and weaknesses of the players within this grouping. Magassa is the standout player in the position according to my ratings while other midfielders need to improve their ‘in possession’ play.\nIt was also possible to see from the forwards screen that the team were are very reliant on Jarrod Bowen in attacking situations and this identifies an area where the team could look to strengthen in the upcoming transfer windows. Likewise, the striker screen shows clearly that Pablo is strong out of possession but needs to improve his shot volume to become more successful."
   },
   {
-    "objectID": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
-    "href": "projects/weekly-healthcheck.html#what-a-club-could-do-with-this",
+    "objectID": "projects/weekly-healthcheck.html#next-steps",
+    "href": "projects/weekly-healthcheck.html#next-steps",
     "title": "West Ham weekly healthcheck Power BI dashboard",
-    "section": "What a club could do with this",
-    "text": "What a club could do with this\nA club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data."
+    "section": "Next steps",
+    "text": "Next steps\nThe dashboard currently focuses on the ‘in possession’ and ‘out of possession’ phases. To develop it further I would look to include visuals that show how these players are performing in both attacking and defensive set-pieces as well as well and attacking and defensive transitions. This could be done by building ratings in these areas and having additional screens for each positional area.\nThe dashboard could also be used to build a rating system to apply to opposition scouting. This would enable an analyst to dig deeper from the tactical style of the opposition and look at which players in particular are better at implementing that style."
   },
   {
     "objectID": "index.html",
@@ -159,5 +166,12 @@
     "title": "About me",
     "section": "Get in touch",
     "text": "Get in touch\nI’d love to hear from anyone working in or around football analytics. You can find me on the contact page."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Project 1: West Ham player performance healthcheck Power BI dashboard\n\nA Power BI dashboard showing how the West Ham squad has been performing this season using ratings deveoped to evaluate their performance in and out of possession.\nWest Ham performance healthcheck dashboard"
   }
 ]
