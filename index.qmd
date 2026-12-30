@@ -5,7 +5,7 @@ page-layout: full
 ---
 
 ::: {.hero}
-# Hi, I'm Louis.
+# Football data analysis
 
 <p class="tagline">I'm turning a lifelong love of football into a career in data analytics. I'm a West Ham season ticket holder currently studying a MSc Data Analytics in Football. I'm hosting my work here and looking for opportunities for real world analytics experience</p>
 

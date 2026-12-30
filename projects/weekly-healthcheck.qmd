@@ -1,6 +1,6 @@
 ---
 title: "West Ham weekly healthcheck Power BI dashboard"
-description: "A healthcheck of West Ham's season using a Power BI player comparison dashboard."
+description: "A Power BI player comparison dashboard to provide a healthcheck on West Ham's season."
 date: "2026-12-22"
 categories: [power-bi]
 ---
@@ -11,67 +11,98 @@ The dashboard will be updated weekly and the findings will be in the [blog secti
 
 ## The aim
 
-To create a Power BI dashbaord showing how West Ham's squad is performing this season. The dashboard could be used to: <ul>
+To create a Power BI dashboard showing how West Ham's squad is performing this season. The dashboard could be used to: <ul>
 <li>compare player performance by position</li>
 <li>evaluate player performance against the team's tactical style</li> 
 <li>identify any gaps in the squad prior to transfer windows</li>
 </ul>
 
-My plan for the dashboard was to divide it into different screens for each position group with an intro page that explains to context behind West Ham's season so far. The intro page will display a text summary from the OPTA analyst website that I will update manually. This shows the current situation (points, expected points, league position and points from the automatic promotion places) as well as rankings for key stylistic metrics such as possession, PPDA, crossing and others. These provide the tactical context for my positional ratings.
+Having completed a Power BI module as part of my Data Analytics in Football masters, I wanted to try and take these skills and build a dashboard that helps explain West Ham's season so far. 
 
-The position grouping screens then provide a scatter plot showing each player's performance based on ratings for their work in and out of possession. There will also be a sperate stacked bar chart on each screen pulling out a key metric for the position.
+I was able to get lots of metrics from Wyscout for the squad. Rather than just pick a few of them to display on a dashboard, however, I decided to divide the squad into positional groups and build ratings specific to each position. The ratings would be weighted and relate a closely as possible to the tactical style of the team. For version 1 of the dashboard, I developed ratings for the 'in possession' and 'out of possession' phases of play. 
+
+The dashboard would then display an intro page with general info about the season so far and individual pages for each positional group. Each positional page would contain a scatter plot of the two ratings with minutes played displayed by the size of the marker. I would also include a stacked bar chart for one additional key metric for that position. 
 
 ## The data
 
 All the data comes from Wyscout for the 2026 to 2027 season.
 
-## The method 
+## The ratings
+
+My key aim for the ratings calculations was to ensure they were related to West Ham's tactical style while also keeping them fairly simple for version 1. I only had a few useful metrics for goalkeepers so didn't create ratings for them and just used 'prevented goals per 90' and 'save rate %'.
+
+For the rest of the  positons the ratings calculations were as follows.
+
+<b>Full backs</b>
+
+In possession = Crosses per 90 (50%), Progressive runs per 90 (30%), Pass success into final third (20%)
+
+Out of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)
+
+<b>Centre backs</b>
+
+In possession = Pass success (50%), Progressive passes per 90 (30%), Passes per 90 (20%)
+
+Out of possession = Successful defensive actions per 90 (75%), Aerial duel success (25%)
+
+<b>Midfielders</b>
+
+In possession = Crosses per 90 (50%), Progressive runs per 90 (30%), Through passes per 90 (20%)
+
+Out of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)
+
+<b>Forwards/Wingers</b>
+
+In possession = Dribbles per 90 (50%), Passes into final third per 90 (30%), Expected assists per 90 (20%)
+
+Out of possession = Successful defensive actions per 90 (75%), Defesive duel success (25%)
+
+<b>Strikers</b>
+
+In possession = Expected goals per 90 (50%), Offensive duel success (30%), Touches in box per 90 (20%)
+
+Out of possession = Successful defensive actions per 90 (75%), Defesive dual success (25%)
+
+
+## Building the dashboard 
 
 <h3>Part 1 - preparing the data in python</h3>
-Firstly I needed to split the original data into 2 parts. One part contained all the metrics I needed to create my positional ratings and the other contained all the additional metrics I needed for the dashbaord. I created a temporary dataframe for the additional standalone metrics and then started work on my ratings.
+Firstly, I needed to split the original data into 2 parts. One part contained all the metrics I needed for my positional ratings and the other contained all the additional metrics I needed for the dashboard. I created a temporary dataframe for the additional metrics to keep them as-is for now.
 
-I started by standardising all the metrics I was going to use in the ratings using a standardisation scaler. This was done as the metrics I was using dodn't all fall on a consistent scale. For example some were percentages wereas others were total actions for a player in a match. After this was done I used weightings to create 2 ratings for each position. An 'in possession' rating (attack) and an 'out of possession' rating (defence). The ratings took into account the tactical tendencies of the team, so for example West Ham are a high possession team so need full backs to overlap to try and create crossing opportunities. As such crossing volume and success are a key part of the in possession rating.  
-
-The position groups I created ratings for were:
-<ul>
-<li>Full backs</li>
-<li>Centre backs</li>
-<li>Central midfielders</li>
-<li>Forwards/wingers</li>
-<li>Strikers</li>
-</ul>
-
-I only had a couple of available metrics for goalkeepers so didn't need to create ratings for that positional screen. 
-
+For the positional metrics, I started by standardising all the data using a standardisation scaler. This was done as the data I was using didn't have a consistent scale. For example, some were percentages like pass success and others were total actions like crosses attempted.   
+ 
 After creating the ratings for each position group I merged the temporary dataframe with the additional metrics back into the main dataframe with the ratings and exported it all into a CSV.
 
 <h3>Part 2 - building the dashboard</h3>
-The build the dashbaord I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.
+The build the dashboard I connected the file I had exported from python using power query and manually created a new column with the position groupings. I then started work on the first position screen.
 
-I started with full backs and created a scatter plot to show how each of West Ham's full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham's full backs are required to overlap and create width. 
+I started with full backs and created a scatter plot to show how each of West Ham's full backs compared with their in and out of possession ratings. I also added some context by sizing the markers on the plot by minutes played. Finally, I added a stacked bar chart for a key metric. In the case of full backs I used expected assists as West Ham's full backs are required to overlap and create width and ideally chances from crossing situations. 
 
-I then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeeprs I only had a couple of useful metrics so I used 'prevented goals' and 'save rate' on the scatter and expected goals against for the additional bar plot. 
+I then duplicated the screen for the other position groups and plugged in the specific metrics I wanted to use. For goalkeepers I only had a couple of useful metrics so I used 'prevented goals' and 'save rate' on the scatter and expected goals against for the additional bar plot. 
 
 ## The dashboard
 
-The below screenshots show the different pages of the dashboard.
+The below screenshots show the intro screen and one of the positional screens.
 
-![Intro page](projects\dashboard.png)
+<b>Intro screen</b>
 
-*Embed your Power BI report here. If "Publish to web" isn't available on your account, use a screenshot and link to the .pbix file in your GitHub repo.*
+<img src = "./dashboard.png" style="height: 350px; width: 600px" >
 
-```html
-<!-- Paste the Power BI embed iframe here, using the dashboard-embed class: -->
-<!-- <iframe class="dashboard-embed" src="YOUR-POWER-BI-PUBLISH-TO-WEB-URL" allowfullscreen></iframe> -->
-```
+<b>Positional screen (full backs)</b>
 
-## What I found
+<img src = "./fullbacks.png" style="height: 350px; width: 600px" >
 
-From the dashboard it is possible to compare the players within their own positional groups and see who is performing well in certain areas. For example it was possible to see that Morato was perfoming well in metrics for the centre back profile despite mostly playing as left back.
+## Findings
 
-It is also possible to see from the dashboard how player profiles differ within positional groups. For example Pablo performed well in duels and touches in the box but doesn't take enough shots. As a result his xG numbers are low.
+The dashboard achieved the main aims I had for it. From the plots it was easy to see how the players in the squad were performing on and off the ball. It was possible from the screens, for example, to see that Hermansen was outperforming young goalkeeper Herrick (who had come in for a few games earlier in the season).
 
-## What a club could do with this
+It was also possible to get an idea from the midfielders screen of some of the strengths and weaknesses of the players within this grouping. Magassa is the standout player in the position according to my ratings while other midfielders need to improve their 'in possession' play. 
 
-A club could use a dashboard like this to judge performance over the season. A club could also add the dashboard by including more data from different sources such as physical or tracking data.
+It was also possible to see from the forwards screen that the team were are very reliant on Jarrod Bowen in attacking situations and this identifies an area where the team could look to strengthen in the upcoming transfer windows. Likewise, the striker screen shows clearly that Pablo is strong out of possession but needs to improve his shot volume to become more successful.
+
+## Next steps
+
+The dashboard currently focuses on the 'in possession' and 'out of possession' phases. To develop it further I would look to include visuals that show how these players are performing in both attacking and defensive set-pieces as well as well and attacking and defensive transitions. This could be done by building ratings in these areas and having additional screens for each positional area.
+
+The dashboard could also be used to build a rating system to apply to opposition scouting. This would enable an analyst to dig deeper from the tactical style of the opposition and look at which players in particular are better at implementing that style. 
 

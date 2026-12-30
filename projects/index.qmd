@@ -11,3 +11,9 @@ listing:
   categories: true
 page-layout: full
 ---
+
+<H2>Project 1: West Ham player performance healthcheck Power BI dashboard</H2>
+
+A Power BI dashboard showing how the West Ham squad has been performing this season using ratings deveoped to evaluate their performance in and out of possession. 
+
+[West Ham performance healthcheck dashboard](.\weekly-healthcheck.qmd)

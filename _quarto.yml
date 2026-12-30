@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "Louis Maughan - football analysis"
+  title: "Louis Maughan - football data analysis"
   description: "Football data analytics portfolio: projects, dashboards and writing."
   site-url: https://louismaughan.github.io/louis-portfolio
   repo-url: https://github.com/louismaughan/louis-portfolio
