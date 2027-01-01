@@ -10,40 +10,60 @@
 <atom:link href="https://louismaughan.github.io/louis-portfolio/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Football data analytics portfolio: projects, dashboards and writing.</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>Where is it going wrong? Left back: part 1</title>
+  <title>Are West Ham’s strikers getting the job done?</title>
   <link>https://louismaughan.github.io/louis-portfolio/blog/posts/welcome/</link>
   <description><![CDATA[ 
 
 
 
 
-<p>West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.</p>
-<p>Let’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.</p>
-<p>Let’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium.</p>
-<section id="how-is-morato-performing" class="level2">
-<h2 class="anchored" data-anchor-id="how-is-morato-performing">How is Morato performing?</h2>
-<p>Morato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://louismaughan.github.io/louis-portfolio/blog1.png" class="img-fluid figure-img"></p>
-<figcaption>Morato vs league average radar plot</figcaption>
-</figure>
-</div>
-<p>The above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.</p>
-<p>He has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.</p>
-<p>With Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side.</p>
+<p>For my first independent project, I have created a Power BI dashboard showing how West Ham’s squad has been performing this season. A complete description of the project can be found on the <a href="../../../projects/weekly-healthcheck.html">weekly healthcheck page</a>.</p>
+<p>West Ham have faced criticism for a long time on their ability to sign new strikers. Many have failed in the Premier League and their best goalscorers in recent years have been attacking midfielders like Bowen, Soucek and Benrahma or converted midfielders like Antonio and Arnautovic.</p>
+<p>Bowen was leading the way again this season before his injury but the club’s current top scorer is centre back Mavropanos with midfielders Bowen, Soucek and Mukasa all scoring more than the current crop of strikers.</p>
+<p>My performance dashboard shows three very different profiles. Pablo is one of the best ‘out of possession’ forwards in the league who excels at winning the ball back and helping to keep the team in possession high up the pitch. Piroe looks dangerous in the box, when the team can get the ball to him and Castellanos sits somewhere in the middle as the most rounded striker of the group.</p>
+<p><img src="https://louismaughan.github.io/louis-portfolio/blog/posts/welcome/strikers.png" style="height: 350px; width: 600px"></p>
+<section id="the-season-so-far" class="level2">
+<h2 class="anchored" data-anchor-id="the-season-so-far">The season so far</h2>
+<h3 class="anchored">
+West Ham striker goals
+</h3>
+<ul>
+<li>
+Piroe - 4
+</li>
+<li>
+Castellanos - 3
+</li>
+<li>
+Pablo - 2
+</li>
+</ul>
+<h3 class="anchored">
+West Ham striker xG
+</h3>
+<ul>
+<li>
+Castellanos - 5.9
+</li>
+<li>
+Piroe - 5.4
+</li>
+<li>
+Pablo - 2
+</li>
+</ul>
+<p>We can see from the numbers above that West Ham’s strikers have been struggling to make an impact in the scoring charts, despite the team being the top scorers in the league and having the second highest expected goals (xG).</p>
+<p>Piroe made a bit of an impact early on in the season but has struggled since Scott Parker took over as manager. Castellanos has shown signs recently that his goalscoring might catch his xG numbers. Pablo, on the other hand, has continued to play a useful role in the tactical approach without making much of an impact in front of goal.</p>
 </section>
-<section id="what-kind-of-role-was-morato-expected-to-play" class="level2">
-<h2 class="anchored" data-anchor-id="what-kind-of-role-was-morato-expected-to-play">What kind of role was Morato expected to play?</h2>
-<p>The data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.</p>
-<p>Nuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him.</p>
-</section>
-<section id="do-west-ham-already-have-a-better-left-back" class="level2">
-<h2 class="anchored" data-anchor-id="do-west-ham-already-have-a-better-left-back">Do West Ham already have a better left back?</h2>
-<p>As we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.</p>
-<p>If you work in or around football analytics, I’d love to hear from you. Get in touch via the <a href="../../../contact.html">contact page</a>.</p>
+<section id="do-west-ham-need-an-upgrade" class="level2">
+<h2 class="anchored" data-anchor-id="do-west-ham-need-an-upgrade">Do West Ham need an upgrade?</h2>
+<p>The scoring numbers alone would suggest West Ham should be looking to bring in someone who can add some more goals and reduce the burden on the likes of Bowen and Soucek in the second half of the season.</p>
+<p>The problem they may find, however, is that they can’t replace the work that Pablo and Castellanos do away from the goal. We have already seen Piroe’s minutes reduce as he doesn’t offer enough in defensive situations and the team doesn’t provide enough direct service to him. Signing another ‘finisher’ might not be the answer.</p>
+<p><img src="https://louismaughan.github.io/louis-portfolio/blog/posts/welcome/champ_strikers.png" style="height: 350px; width: 600px"></p>
+<p>This plot shows how West Ham’s three strikers compare with centre the rest of the centre forwards around the league. Pablo stands out in the out of possession phase but the other two aren’t obviously complete enough to lead the line for a team that is aiming to win the division.</p>
+<p>In conclusion, West Ham should look at the market and try and find a stand out striker but if that is not possible in this window they should continue to rely on the specific strengths that Pablo and Castellanos bring and hope that Bowen stays fit for the remainder of the season.</p>
 
 
 <!-- -->
@@ -53,7 +73,7 @@
  ]]></description>
   <category>Performance analysis</category>
   <guid>https://louismaughan.github.io/louis-portfolio/blog/posts/welcome/</guid>
-  <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

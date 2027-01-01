@@ -1,5 +1,110 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About me",
+    "section": "",
+    "text": "I’m Louis Maughan, and football has been the constant in my life for as long as I can remember. I’ve spent years watching it, talking about it and playing it as an amateur, and somewhere along the way I started wondering what the numbers could tell us that our eyes and arguments in the pub couldn’t.\nThat curiosity is why I’m now studying for an MSc in Data Analytics in Football, and why I’m making a career change into the game’s analytics side."
+  },
+  {
+    "objectID": "about.html#why-football-analytics",
+    "href": "about.html#why-football-analytics",
+    "title": "About me",
+    "section": "Why football analytics?",
+    "text": "Why football analytics?\n[Add a short, honest paragraph here: what pulled you towards data, a moment when a stat changed how you saw a match, and what you hope to do in the industry, such as recruitment, performance analysis or opposition analysis.]"
+  },
+  {
+    "objectID": "about.html#what-i-bring",
+    "href": "about.html#what-i-bring",
+    "title": "About me",
+    "section": "What I bring",
+    "text": "What I bring\n\nFootball knowledge from the pitch and the stands. As an amateur player, I know what it feels like to play in a system, not just read about one. [Add your position, level or league if you’d like.]\nTechnical skills. Python for data wrangling, analysis and visualisation, and Power BI for dashboards people can actually use.\nClear communication. I try to explain what the data means in plain football language, because an insight nobody understands doesn’t change any decisions.\nA fresh perspective. I’m coming from a different career, which means I bring experience from outside the game. [Add one or two lines about your previous work and the transferable skills: stakeholder communication, reporting, working to deadlines.]"
+  },
+  {
+    "objectID": "about.html#skills-and-tools",
+    "href": "about.html#skills-and-tools",
+    "title": "About me",
+    "section": "Skills and tools",
+    "text": "Skills and tools\n\n\n\n\n\n\n\nArea\nTools and methods\n\n\n\n\nData analysis\nPython (pandas, NumPy), exploratory analysis, per-90 and percentile metrics\n\n\nFootball data\nStatsBomb open data, event data, [add others you’ve used, e.g. FBref, Understat]\n\n\nVisualisation\nmplsoccer, matplotlib, Power BI\n\n\nModelling\nscikit-learn, [add xG or other models you’ve built]\n\n\nOther\nGit and GitHub, Quarto, [add SQL or anything else you use]\n\n\n\n[Tip: as you finish projects, link each skill to the project that proves it.]"
+  },
+  {
+    "objectID": "about.html#outside-the-data",
+    "href": "about.html#outside-the-data",
+    "title": "About me",
+    "section": "Outside the data",
+    "text": "Outside the data\n[A couple of lines on who you support, how you play, or anything else that makes you memorable. This is your personal page, so keep it human.]"
+  },
+  {
+    "objectID": "about.html#get-in-touch",
+    "href": "about.html#get-in-touch",
+    "title": "About me",
+    "section": "Get in touch",
+    "text": "Get in touch\nI’d love to hear from anyone working in or around football analytics. You can find me on the contact page."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html",
+    "href": "blog/posts/welcome/index.html",
+    "title": "Are West Ham’s strikers getting the job done?",
+    "section": "",
+    "text": "For my first independent project, I have created a Power BI dashboard showing how West Ham’s squad has been performing this season. A complete description of the project can be found on the weekly healthcheck page.\nWest Ham have faced criticism for a long time on their ability to sign new strikers. Many have failed in the Premier League and their best goalscorers in recent years have been attacking midfielders like Bowen, Soucek and Benrahma or converted midfielders like Antonio and Arnautovic.\nBowen was leading the way again this season before his injury but the club’s current top scorer is centre back Mavropanos with midfielders Bowen, Soucek and Mukasa all scoring more than the current crop of strikers.\nMy performance dashboard shows three very different profiles. Pablo is one of the best ‘out of possession’ forwards in the league who excels at winning the ball back and helping to keep the team in possession high up the pitch. Piroe looks dangerous in the box, when the team can get the ball to him and Castellanos sits somewhere in the middle as the most rounded striker of the group."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#the-season-so-far",
+    "href": "blog/posts/welcome/index.html#the-season-so-far",
+    "title": "Are West Ham’s strikers getting the job done?",
+    "section": "The season so far",
+    "text": "The season so far\n\nWest Ham striker goals\n\n\n\nPiroe - 4\n\n\nCastellanos - 3\n\n\nPablo - 2\n\n\n\nWest Ham striker xG\n\n\n\nCastellanos - 5.9\n\n\nPiroe - 5.4\n\n\nPablo - 2\n\n\nWe can see from the numbers above that West Ham’s strikers have been struggling to make an impact in the scoring charts, despite the team being the top scorers in the league and having the second highest expected goals (xG).\nPiroe made a bit of an impact early on in the season but has struggled since Scott Parker took over as manager. Castellanos has shown signs recently that his goalscoring might catch his xG numbers. Pablo, on the other hand, has continued to play a useful role in the tactical approach without making much of an impact in front of goal."
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html#do-west-ham-need-an-upgrade",
+    "href": "blog/posts/welcome/index.html#do-west-ham-need-an-upgrade",
+    "title": "Are West Ham’s strikers getting the job done?",
+    "section": "Do West Ham need an upgrade?",
+    "text": "Do West Ham need an upgrade?\nThe scoring numbers alone would suggest West Ham should be looking to bring in someone who can add some more goals and reduce the burden on the likes of Bowen and Soucek in the second half of the season.\nThe problem they may find, however, is that they can’t replace the work that Pablo and Castellanos do away from the goal. We have already seen Piroe’s minutes reduce as he doesn’t offer enough in defensive situations and the team doesn’t provide enough direct service to him. Signing another ‘finisher’ might not be the answer.\n\nThis plot shows how West Ham’s three strikers compare with centre the rest of the centre forwards around the league. Pablo stands out in the out of possession phase but the other two aren’t obviously complete enough to lead the line for a team that is aiming to win the division.\nIn conclusion, West Ham should look at the market and try and find a stand out striker but if that is not possible in this window they should continue to rely on the specific strengths that Pablo and Castellanos bring and hope that Bowen stays fit for the remainder of the season."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Project 1: West Ham player performance healthcheck Power BI dashboard\n\nA Power BI dashboard showing how the West Ham squad has been performing this season using ratings deveoped to evaluate their performance in and out of possession.\nWest Ham performance healthcheck dashboard"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "The best way to reach me is through any of these:\n\nLinkedIn: linkedin.com/in/louismaughan\nGitHub: github.com/louismaughan\nX / Bluesky: [add your handle]"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "",
+    "section": "What I do",
+    "text": "What I do\nMy main interests are opposition analysis, scouting analysis and predictive modeling using expected goals. I use Python and Power BI to ask practical questions about the game: who should a club look at, how does a team really play, and what should a coach take from the next match."
+  },
+  {
+    "objectID": "index.html#featured-project",
+    "href": "index.html#featured-project",
+    "title": "",
+    "section": "Featured project",
+    "text": "Featured project\n\nPower BI dashboard\nWest Ham 2026/27 season performance dashboard: West Ham season healthcheck (Power BI)"
+  },
+  {
+    "objectID": "index.html#latest-writing",
+    "href": "index.html#latest-writing",
+    "title": "",
+    "section": "Latest writing",
+    "text": "Latest writing\nSee the blog for my latest posts."
+  },
+  {
     "objectID": "projects/weekly-healthcheck.html",
     "href": "projects/weekly-healthcheck.html",
     "title": "West Ham weekly healthcheck Power BI dashboard",
@@ -56,122 +161,10 @@
     "text": "Next steps\nThe dashboard currently focuses on the ‘in possession’ and ‘out of possession’ phases. To develop it further I would look to include visuals that show how these players are performing in both attacking and defensive set-pieces as well as well and attacking and defensive transitions. This could be done by building ratings in these areas and having additional screens for each positional area.\nThe dashboard could also be used to build a rating system to apply to opposition scouting. This would enable an analyst to dig deeper from the tactical style of the opposition and look at which players in particular are better at implementing that style."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "",
-    "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "",
-    "section": "What I do",
-    "text": "What I do\nMy main interests are opposition analysis, scouting analysis and predictive modeling using expected goals. I use Python and Power BI to ask practical questions about the game: who should a club look at, how does a team really play, and what should a coach take from the next match."
-  },
-  {
-    "objectID": "index.html#featured-project",
-    "href": "index.html#featured-project",
-    "title": "",
-    "section": "Featured project",
-    "text": "Featured project\n\nPower BI dashboard\nWest Ham 2026/27 season performance dashboard: West Ham season healthcheck (Power BI)"
-  },
-  {
-    "objectID": "index.html#latest-writing",
-    "href": "index.html#latest-writing",
-    "title": "",
-    "section": "Latest writing",
-    "text": "Latest writing\nSee the blog for my latest posts."
-  },
-  {
     "objectID": "blog/index.html",
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "Where is it going wrong? Left back: part 1\n\n\n\nPerformance analysis\n\n\n\n\nHow are West Ham really doing at left back and do we need a replacement in January?.\n\n\n\n\n\n\nNov 11, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "The best way to reach me is through any of these:\n\nLinkedIn: linkedin.com/in/louismaughan\nGitHub: github.com/louismaughan\nX / Bluesky: [add your handle]"
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html",
-    "href": "blog/posts/welcome/index.html",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "",
-    "text": "West Ham are already onto their second manager of the season, despite only being 6 points off the league in the Championship. Fan are not happy and several players are getting the brunt of the blame.\nLet’s leave the keeper for now but on-loan left back Morato has received a fair amount of criticism. He was brought in by Nuno from his old club Nottingham Forest, with some let’s day mixed feedback from Forest fans but was still expected to perform well in the econd tier.\nLet’s use the data to assess just how well Morato has performed and see if West Ham need to spend to get an upgrade or if the answer might already be at the London Stadium."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "href": "blog/posts/welcome/index.html#how-is-morato-performing",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "How is Morato performing?",
-    "text": "How is Morato performing?\nMorato seemed to have secured the left back starting position from Olly Scarles who started the season in that spot but made a couple of costly errors. Morato has played 617 minutes compared to Scarles’ 507 and was started both of the home defeats against Southampton and West Brom.\n\n\n\nMorato vs league average radar plot\n\n\nThe above radar of Morato’s performance this season shows how he comppares to the average of Championship left backs this season. We can see that he’s done well in defensive situations and when he’s in possession.\nHe has struggled , however, to provide much threat as an attacking force. His total 0.36 of expected assits so far is only 0.02 more than Scarles after 110 more minutes and his 1.6 crosses per 90 minutes puts him way down the list of Championship full backs. Scarles, who has been criticised for his attacking play, attempts exactly double the number of crosses.\nWith Manor Soloman struggling to make an impact and Austbo still adjusting to life in England only 30% of West Ham’ attack have come down the left comapred to 36% through the middle and 34% down the right. They could do with some help on that side."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
-    "href": "blog/posts/welcome/index.html#what-kind-of-role-was-morato-expected-to-play",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "What kind of role was Morato expected to play?",
-    "text": "What kind of role was Morato expected to play?\nThe data profile of the Brazilian’s season so far aligned with the history at Forest last season shows that he’s perhaps been misjudged slightly. He was used largely as a centre-back in a back 4 our left sided centre back in a back 3 for Forest. These performances were largely in the Europa league where he started 13 games to compared to 14 starts in the Premier League.\nNuno was using him largely as centre back at full back rather than the type of traditional full back that we would expect. This helps to explain why the left hand side has been used less as a attacking option for West Ham and also why Solomon has also found it hard without a full back overlapping him."
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "href": "blog/posts/welcome/index.html#do-west-ham-already-have-a-better-left-back",
-    "title": "Where is it going wrong? Left back: part 1",
-    "section": "Do West Ham already have a better left back?",
-    "text": "Do West Ham already have a better left back?\nAs we have already seen from a quick look at the data it may be that West Ham already have an upgrade in the squad in the shape of Ollie Scarles. He seemed to suffer from a lack of confidence after his mistakes early in the season but a new start under a new manager could be exactly what he needs.\nIf you work in or around football analytics, I’d love to hear from you. Get in touch via the contact page."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About me",
-    "section": "",
-    "text": "I’m Louis Maughan, and football has been the constant in my life for as long as I can remember. I’ve spent years watching it, talking about it and playing it as an amateur, and somewhere along the way I started wondering what the numbers could tell us that our eyes and arguments in the pub couldn’t.\nThat curiosity is why I’m now studying for an MSc in Data Analytics in Football, and why I’m making a career change into the game’s analytics side."
-  },
-  {
-    "objectID": "about.html#why-football-analytics",
-    "href": "about.html#why-football-analytics",
-    "title": "About me",
-    "section": "Why football analytics?",
-    "text": "Why football analytics?\n[Add a short, honest paragraph here: what pulled you towards data, a moment when a stat changed how you saw a match, and what you hope to do in the industry, such as recruitment, performance analysis or opposition analysis.]"
-  },
-  {
-    "objectID": "about.html#what-i-bring",
-    "href": "about.html#what-i-bring",
-    "title": "About me",
-    "section": "What I bring",
-    "text": "What I bring\n\nFootball knowledge from the pitch and the stands. As an amateur player, I know what it feels like to play in a system, not just read about one. [Add your position, level or league if you’d like.]\nTechnical skills. Python for data wrangling, analysis and visualisation, and Power BI for dashboards people can actually use.\nClear communication. I try to explain what the data means in plain football language, because an insight nobody understands doesn’t change any decisions.\nA fresh perspective. I’m coming from a different career, which means I bring experience from outside the game. [Add one or two lines about your previous work and the transferable skills: stakeholder communication, reporting, working to deadlines.]"
-  },
-  {
-    "objectID": "about.html#skills-and-tools",
-    "href": "about.html#skills-and-tools",
-    "title": "About me",
-    "section": "Skills and tools",
-    "text": "Skills and tools\n\n\n\n\n\n\n\nArea\nTools and methods\n\n\n\n\nData analysis\nPython (pandas, NumPy), exploratory analysis, per-90 and percentile metrics\n\n\nFootball data\nStatsBomb open data, event data, [add others you’ve used, e.g. FBref, Understat]\n\n\nVisualisation\nmplsoccer, matplotlib, Power BI\n\n\nModelling\nscikit-learn, [add xG or other models you’ve built]\n\n\nOther\nGit and GitHub, Quarto, [add SQL or anything else you use]\n\n\n\n[Tip: as you finish projects, link each skill to the project that proves it.]"
-  },
-  {
-    "objectID": "about.html#outside-the-data",
-    "href": "about.html#outside-the-data",
-    "title": "About me",
-    "section": "Outside the data",
-    "text": "Outside the data\n[A couple of lines on who you support, how you play, or anything else that makes you memorable. This is your personal page, so keep it human.]"
-  },
-  {
-    "objectID": "about.html#get-in-touch",
-    "href": "about.html#get-in-touch",
-    "title": "About me",
-    "section": "Get in touch",
-    "text": "Get in touch\nI’d love to hear from anyone working in or around football analytics. You can find me on the contact page."
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Project 1: West Ham player performance healthcheck Power BI dashboard\n\nA Power BI dashboard showing how the West Ham squad has been performing this season using ratings deveoped to evaluate their performance in and out of possession.\nWest Ham performance healthcheck dashboard"
+    "text": "Are West Ham’s strikers getting the job done?\n\n\n\nPerformance analysis\n\n\n\n\nHow are West Ham’s strikers performing and should the club be looking for an upgrade this January?\n\n\n\n\n\n\nDec 31, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
